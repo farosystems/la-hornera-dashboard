@@ -5,8 +5,8 @@ import './globals.css'
 import { ClerkProvider } from '@clerk/nextjs'
 
 export const metadata: Metadata = {
-  title: 'MaxiPet Admin',
-  description: 'Panel de administración para el catálogo de MaxiPet',
+  title: 'La Hornera Admin',
+  description: 'Panel de administración para el catálogo de La Hornera',
   generator: 'v0.dev',
   icons: {
     icon: '/logo.png',
