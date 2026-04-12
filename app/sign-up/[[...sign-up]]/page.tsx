@@ -12,6 +12,7 @@ export default function SignUpPage() {
             Crea tu cuenta de administrador
           </p>
         </div>
+<<<<<<< HEAD
         <SignUp
           path="/sign-up"
           routing="path"
@@ -22,6 +23,14 @@ export default function SignUpPage() {
               rootBox: "mx-auto",
               card: "shadow-lg",
             },
+=======
+        <SignUp 
+          appearance={{
+            elements: {
+              rootBox: "mx-auto",
+              card: "shadow-lg"
+            }
+>>>>>>> d85d6698c78529d3fde2962968c0fe83475ca194
           }}
         />
       </div>

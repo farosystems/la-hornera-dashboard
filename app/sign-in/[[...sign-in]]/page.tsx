@@ -12,6 +12,7 @@ export default function SignInPage() {
             Accede al panel de administración
           </p>
         </div>
+<<<<<<< HEAD
         <SignIn
           path="/sign-in"
           routing="path"
@@ -41,6 +42,16 @@ export default function SignInPage() {
             Si el usuario solo existe en Supabase, no podés entrar: tiene que existir en Clerk.
           </p>
         </div>
+=======
+        <SignIn 
+          appearance={{
+            elements: {
+              rootBox: "mx-auto",
+              card: "shadow-lg"
+            }
+          }}
+        />
+>>>>>>> d85d6698c78529d3fde2962968c0fe83475ca194
       </div>
     </div>
   )

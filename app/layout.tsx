@@ -32,10 +32,14 @@ html {
         `}</style>
       </head>
       <body>
+<<<<<<< HEAD
         <ClerkProvider
           signInUrl="/sign-in"
           signUpUrl="/sign-up"
         >
+=======
+        <ClerkProvider>
+>>>>>>> d85d6698c78529d3fde2962968c0fe83475ca194
           {children}
         </ClerkProvider>
       </body>

@@ -4,6 +4,7 @@ import { twMerge } from "tailwind-merge"
 export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs))
 }
+<<<<<<< HEAD
 
 export function formatCurrency(
   value: number | undefined | null,
@@ -21,3 +22,5 @@ export function formatCurrency(
 
 export const DEFAULT_CURRENCY = "ARS"
 export const DEFAULT_LOCALE = "es-AR"
+=======
+>>>>>>> d85d6698c78529d3fde2962968c0fe83475ca194

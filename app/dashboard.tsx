@@ -15,12 +15,15 @@ import { ProductosPlanesSection } from "./components/productos-planes-section"
 import { ConfiguracionZonas } from "./components/configuracion-zonas"
 import { ConfiguracionWebComponent } from "./components/configuracion-web"
 import { PromosSection } from "./components/promos-section"
+<<<<<<< HEAD
 import { ClientesSection } from "@/components/pos/clientes-section"
 import { UsuariosSection } from "@/components/pos/usuarios-section"
 import { VentasSection } from "@/components/pos/ventas-section"
 import { CuentasCorrientesSection } from "@/components/pos/cuentas-corrientes-section"
 import { PagosSection } from "@/components/pos/pagos-section"
 import { CajaSection } from "@/components/pos/caja-section"
+=======
+>>>>>>> d85d6698c78529d3fde2962968c0fe83475ca194
 import { useSupabaseData } from "./hooks/use-supabase-data"
 import { SidebarInset, SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar"
 import { Separator } from "@/components/ui/separator"
@@ -159,6 +162,7 @@ function Dashboard() {
         return "Promociones"
       case "configuracion":
         return "Configuración"
+<<<<<<< HEAD
       case "pos-clientes":
         return "Clientes (comercio)"
       case "pos-usuarios":
@@ -171,6 +175,8 @@ function Dashboard() {
         return "Pagos"
       case "pos-caja":
         return "Caja"
+=======
+>>>>>>> d85d6698c78529d3fde2962968c0fe83475ca194
       default:
         return "Dashboard"
     }
@@ -289,6 +295,7 @@ function Dashboard() {
         )
       case "promos":
         return <PromosSection />
+<<<<<<< HEAD
       case "pos-clientes":
         return <ClientesSection />
       case "pos-usuarios":
@@ -301,6 +308,8 @@ function Dashboard() {
         return <PagosSection />
       case "pos-caja":
         return <CajaSection />
+=======
+>>>>>>> d85d6698c78529d3fde2962968c0fe83475ca194
       case "configuracion":
         return (
           <Tabs defaultValue="zonas" className="w-full">

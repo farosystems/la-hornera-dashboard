@@ -50,6 +50,7 @@ function DialogContent({
   className,
   children,
   showCloseButton = true,
+<<<<<<< HEAD
   preventOutsideClose,
   onInteractOutside,
   ...props
@@ -64,6 +65,12 @@ function DialogContent({
     if (preventOutsideClose) e.preventDefault()
     onInteractOutside?.(e)
   }
+=======
+  ...props
+}: React.ComponentProps<typeof DialogPrimitive.Content> & {
+  showCloseButton?: boolean
+}) {
+>>>>>>> d85d6698c78529d3fde2962968c0fe83475ca194
   return (
     <DialogPortal data-slot="dialog-portal">
       <DialogOverlay />
@@ -74,7 +81,10 @@ function DialogContent({
           className
         )}
         {...props}
+<<<<<<< HEAD
         onInteractOutside={preventOutsideClose ? handleInteractOutside : onInteractOutside}
+=======
+>>>>>>> d85d6698c78529d3fde2962968c0fe83475ca194
       >
         {children}
         {showCloseButton && (
