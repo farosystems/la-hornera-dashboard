@@ -1,10 +1,6 @@
 "use client"
 
-<<<<<<< HEAD
 import { Package, CreditCard, Link2, BarChart3, Tag, Award, Settings, MapPin, Layers, PackageOpen, Percent, Users, UserCog, ShoppingCart, Wallet, Banknote, Landmark } from "lucide-react"
-=======
-import { Package, CreditCard, Link2, BarChart3, Tag, Award, Settings, MapPin, Layers, PackageOpen, Percent } from "lucide-react"
->>>>>>> d85d6698c78529d3fde2962968c0fe83475ca194
 import {
   Sidebar,
   SidebarContent,
@@ -18,7 +14,6 @@ import {
   SidebarRail,
 } from "@/components/ui/sidebar"
 
-<<<<<<< HEAD
 const catalogMenuItems = [
   { title: "Dashboard", icon: BarChart3, url: "#dashboard" },
   { title: "Productos", icon: Package, url: "#productos" },
@@ -47,71 +42,6 @@ const posMenuItems = [
 const sidebarSectionLabelClass =
   "text-sidebar-foreground h-auto min-h-11 flex items-center rounded-lg border border-sidebar-border/70 bg-sidebar-accent/55 px-3 py-2.5 text-sm font-semibold tracking-wide shadow-sm ring-1 ring-sidebar-border/30 dark:bg-sidebar-accent/35"
 
-=======
-const menuItems = [
-  {
-    title: "Dashboard",
-    icon: BarChart3,
-    url: "#dashboard",
-  },
-  {
-    title: "Productos",
-    icon: Package,
-    url: "#productos",
-  },
-  {
-    title: "Combos",
-    icon: PackageOpen,
-    url: "#combos",
-  },
-  {
-    title: "Líneas",
-    icon: Layers,
-    url: "#lineas",
-  },
-  {
-    title: "Categorías",
-    icon: Tag,
-    url: "#categorias",
-  },
-  {
-    title: "Marcas",
-    icon: Award,
-    url: "#marcas",
-  },
-  {
-    title: "Zonas",
-    icon: MapPin,
-    url: "#zonas",
-  },
-  {
-    title: "Planes de Financiación",
-    icon: CreditCard,
-    url: "#planes",
-  },
-  {
-    title: "Productos por Planes",
-    icon: Link2,
-    url: "#productos-planes",
-  },
-  {
-    title: "Planes Especiales",
-    icon: Link2,
-    url: "#productos-plan",
-  },
-  {
-    title: "Promociones",
-    icon: Percent,
-    url: "#promos",
-  },
-  {
-    title: "Configuración",
-    icon: Settings,
-    url: "#configuracion",
-  },
-]
-
->>>>>>> d85d6698c78529d3fde2962968c0fe83475ca194
 export function AppSidebar() {
   return (
     <Sidebar>
@@ -128,7 +58,6 @@ export function AppSidebar() {
       </SidebarHeader>
       <SidebarContent>
         <SidebarGroup>
-<<<<<<< HEAD
           <SidebarGroupLabel className={sidebarSectionLabelClass}>Administración</SidebarGroupLabel>
           <SidebarGroupContent>
             <SidebarMenu>
@@ -150,12 +79,6 @@ export function AppSidebar() {
           <SidebarGroupContent>
             <SidebarMenu>
               {posMenuItems.map((item) => (
-=======
-          <SidebarGroupLabel>Administración</SidebarGroupLabel>
-          <SidebarGroupContent>
-            <SidebarMenu>
-              {menuItems.map((item) => (
->>>>>>> d85d6698c78529d3fde2962968c0fe83475ca194
                 <SidebarMenuItem key={item.title}>
                   <SidebarMenuButton asChild>
                     <a href={item.url} className="flex items-center gap-2">
